@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yashaswini S — AI &amp; ML Portfolio</title>
+  <meta
+    name="description"
+    content="Personal portfolio of Yashaswini S, B.Tech Artificial Intelligence and Machine Learning student. Exploring Intelligence. Building Possibilities."
+  />
+
+  <!-- Google Fonts: Anton (editorial condensed display for PORTFOLIO), Space Grotesk (headings), Plus Jakarta Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress__bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- Ambient Liquid Glass Background Layer -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-bg__mesh"></div>
+    <div class="ambient-orb ambient-orb--blue"></div>
+    <div class="ambient-orb ambient-orb--violet"></div>
+    <div class="ambient-orb ambient-orb--lavender"></div>
+    <canvas id="particleCanvas" class="ambient-bg__particles"></canvas>
+  </div>
+
+  <!-- Floating Liquid Glass Navigation -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav-pill glass-panel" aria-label="Primary Navigation">
+      <a href="#home" class="nav-brand">
+        <span class="nav-brand__dot" aria-hidden="true"></span>
+        <span>Yashaswini S</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="navLinks"
+      >
+        <span class="nav-toggle__line"></span>
+        <span class="nav-toggle__line"></span>
+        <span class="nav-toggle__line"></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link is-active" data-section="home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#certifications" class="nav-link" data-section="certifications">Certifications</a></li>
+        <li><a href="#journey" class="nav-link" data-section="journey">Journey</a></li>
+        <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         SECTION 01 — HERO / LANDING PAGE
+         Editorial layered composition inspired by reference image:
+         1. Giant "PORTFOLIO" text behind cutout with mask-rise animation
+         2. Yashaswini S cutout portrait in foreground
+         3. Flanking editorial labels + Liquid Glass intro dock
+         ========================================================= -->
+    <section id="home" class="hero section">
+      <!-- Floating decorative glass shards -->
+      <div class="hero-float hero-float--left glass-shard" aria-hidden="true"></div>
+      <div class="hero-float hero-float--right glass-shard" aria-hidden="true"></div>
+
+      <div class="hero-stage">
+        <!-- Layer 1: Giant "PORTFOLIO" behind the portrait with mask-rise animation -->
+        <h1 class="hero-backdrop-word" aria-label="Portfolio">
+          <span class="mask-line" aria-hidden="true">
+            <span class="mask-char" style="--char-i: 0;">P</span>
+            <span class="mask-char" style="--char-i: 1;">O</span>
+            <span class="mask-char" style="--char-i: 2;">R</span>
+            <span class="mask-char" style="--char-i: 3;">T</span>
+            <span class="mask-char" style="--char-i: 4;">F</span>
+            <span class="mask-char" style="--char-i: 5;">O</span>
+            <span class="mask-char" style="--char-i: 6;">L</span>
+            <span class="mask-char" style="--char-i: 7;">I</span>
+            <span class="mask-char" style="--char-i: 8;">O</span>
+          </span>
+        </h1>
+
+        <!-- Layer 2: Flanking editorial titles (mirroring reference layout) -->
+        <div class="hero-flank hero-flank--left" aria-hidden="true">
+          <span class="mask-reveal">
+            <span class="mask-reveal__inner">YASHASWINI S</span>
+          </span>
+        </div>
+
+        <div class="hero-flank hero-flank--right" aria-hidden="true">
+          <span class="mask-reveal">
+            <span class="mask-reveal__inner" style="--delay: 0.35s;">AI &amp; ML.</span>
+          </span>
+        </div>
+
+        <!-- Layer 3: Cutout Portrait in front of "PORTFOLIO" -->
+        <div class="hero-portrait-wrap" id="heroPortraitWrap">
+          <div class="hero-portrait-glow" aria-hidden="true"></div>
+          <img
+            src="assets/images/yashaswini.png"
+            alt="Yashaswini S — B.Tech Artificial Intelligence and Machine Learning Student"
+            class="hero-portrait"
+            width="438"
+            height="874"
+            fetchpriority="high"
+          />
+        </div>
+      </div>
+
+      <!-- Hero Identity & Liquid Glass Intro Dock -->
+      <div class="container hero-content">
+        <div class="hero-glass-dock glass-panel interactive-glass">
+          <div class="hero-glass-dock__meta">
+            <span class="status-pill">
+              <span class="status-pill__pulse" aria-hidden="true"></span>
+              B.Tech Artificial Intelligence &amp; Machine Learning Student
+            </span>
+            <h2 class="hero-name">Yashaswini S</h2>
+            <p class="hero-headline">Exploring Intelligence. Building Possibilities.</p>
+            <p class="hero-description">
+              Passionate about Artificial Intelligence, Data Analytics and emerging technologies.
+              Constantly learning, experimenting and exploring innovative ways to turn ideas into
+              meaningful solutions.
+            </p>
+          </div>
+
+          <div class="hero-glass-dock__actions">
+            <div class="cta-group">
+              <a href="#projects" class="btn btn--primary">
+                <span>Explore Projects</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M5 12h14M12 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+              <a href="#contact" class="btn btn--glass">
+                <span>Let's Connect</span>
+              </a>
+            </div>
+
+            <!-- Social Profile Links -->
+            <div class="hero-socials" aria-label="Social profiles">
+              <a
+                href="https://www.linkedin.com/in/yashaswini-s-49532a417?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-chip"
+                aria-label="LinkedIn profile"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z" />
+                  <rect x="2" y="9" width="4" height="12" />
+                  <circle cx="4" cy="4" r="2" />
+                </svg>
+                <span class="sr-only">LinkedIn</span>
+              </a>
+              <a
+                href="https://github.com/yashaswini2803-design"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-chip"
+                aria-label="GitHub profile"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                </svg>
+                <span class="sr-only">GitHub</span>
+              </a>
+              <a
+                href="mailto:yashaswini2803@gmail.com"
+                class="social-chip"
+                aria-label="Send email to yashaswini2803@gmail.com"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2" />
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg>
+                <span class="sr-only">Email</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+          <span class="scroll-indicator__mouse" aria-hidden="true">
+            <span class="scroll-indicator__wheel"></span>
+          </span>
+          <span class="scroll-indicator__text">Scroll to explore</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 02 — ABOUT ME
+         ========================================================= -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">02 / About Me</span>
+          <h2 class="section-title">More Than Just a Student</h2>
+        </div>
+
+        <div class="about-grid">
+          <article class="glass-panel interactive-glass about-story reveal">
+            <div class="about-story__accent" aria-hidden="true"></div>
+            <p class="lead-text">
+              I am a B.Tech Artificial Intelligence and Machine Learning student with a strong
+              interest in Artificial Intelligence, Data Analytics and Data Science. I enjoy
+              exploring emerging technologies, developing my technical knowledge and continuously
+              learning new concepts that can help solve real-world problems.
+            </p>
+            <p class="body-text">
+              I am particularly interested in Python, data-driven technologies, AI applications and
+              innovative approaches to problem-solving.
+            </p>
+
+            <div class="about-traits">
+              <span class="trait-pill">Curiosity</span>
+              <span class="trait-pill">Intelligence</span>
+              <span class="trait-pill">Innovation</span>
+              <span class="trait-pill">Leadership</span>
+            </div>
+          </article>
+
+          <div class="about-side">
+            <article class="glass-panel interactive-glass about-card reveal">
+              <div class="card-heading-row">
+                <span class="icon-badge" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <circle cx="12" cy="12" r="10" />
+                    <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                  </svg>
+                </span>
+                <h3>Languages Known</h3>
+              </div>
+              <div class="chip-grid" role="list">
+                <span class="glass-chip" role="listitem">Tamil</span>
+                <span class="glass-chip" role="listitem">English</span>
+                <span class="glass-chip" role="listitem">Telugu</span>
+                <span class="glass-chip" role="listitem">Kannada</span>
+                <span class="glass-chip" role="listitem">Malayalam</span>
+              </div>
+            </article>
+
+            <article class="glass-panel interactive-glass about-card reveal">
+              <div class="card-heading-row">
+                <span class="icon-badge" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" />
+                  </svg>
+                </span>
+                <h3>Areas of Interest</h3>
+              </div>
+              <ul class="interest-list">
+                <li>Artificial Intelligence</li>
+                <li>Data Analytics</li>
+                <li>Data Science</li>
+                <li>Python Programming</li>
+                <li>Emerging AI Technologies</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 03 — TECHNICAL SKILLS
+         ========================================================= -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">03 / Technical Skills</span>
+          <h2 class="section-title">My Technical Arsenal</h2>
+          <p class="section-subtitle">
+            Organized across core programming, data management, and modern AI disciplines.
+          </p>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="skills-filter reveal" role="tablist" aria-label="Filter skills by category">
+          <button class="filter-btn is-active" type="button" role="tab" aria-selected="true" data-filter="all">All</button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="programming">Programming</button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="database">Databases</button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="ai">AI &amp; Data</button>
+        </div>
+
+        <!-- Rendered dynamically from js/main.js for easy adding/removing/updating -->
+        <div class="skills-grid" id="skillsGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 04 — PROJECT SHOWCASE (Interactive Carousel)
+         ========================================================= -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header section-header--row reveal">
+          <div>
+            <span class="section-eyebrow">04 / Project Showcase</span>
+            <h2 class="section-title">Things I've Created</h2>
+            <p class="section-subtitle">
+              Dedicated showcase slots ready for upcoming projects, code repositories, and live demos.
+            </p>
+          </div>
+
+          <div class="carousel-controls">
+            <button class="carousel-btn" id="projectPrev" type="button" aria-label="Previous project">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M15 18l-6-6 6-6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <button class="carousel-btn" id="projectNext" type="button" aria-label="Next project">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="carousel-viewport reveal" id="projectCarousel">
+          <div class="carousel-track" id="projectTrack"></div>
+        </div>
+        <div class="carousel-dots" id="projectDots" role="tablist" aria-label="Project slides"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 05 — CERTIFICATIONS (Interactive Carousel + Lightbox)
+         ========================================================= -->
+    <section id="certifications" class="section">
+      <div class="container">
+        <div class="section-header section-header--row reveal">
+          <div>
+            <span class="section-eyebrow">05 / Certifications</span>
+            <h2 class="section-title">Learning Beyond Classrooms</h2>
+            <p class="section-subtitle">
+              Online courses and verified credentials in Artificial Intelligence and Computer Science. Click any certificate to enlarge.
+            </p>
+          </div>
+
+          <div class="carousel-controls">
+            <button class="carousel-btn" id="certPrev" type="button" aria-label="Previous certificate">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M15 18l-6-6 6-6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <button class="carousel-btn" id="certNext" type="button" aria-label="Next certificate">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="carousel-viewport reveal" id="certCarousel">
+          <div class="carousel-track" id="certTrack"></div>
+        </div>
+        <div class="carousel-dots" id="certDots" role="tablist" aria-label="Certification slides"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 06 — ROTARACT JOURNEY
+         ========================================================= -->
+    <section id="journey" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">06 / Rotaract Journey</span>
+          <h2 class="section-title">Leadership Beyond Technology</h2>
+          <p class="section-subtitle">
+            Personal growth, community service, and collaborative leadership beyond the classroom.
+          </p>
+        </div>
+
+        <div class="journey-layout">
+          <article class="glass-panel interactive-glass journey-story reveal">
+            <h3>Personal Strengths &amp; Impact</h3>
+            <p class="body-text">
+              Being part of the Rotaract journey strengthens my ability to lead with empathy,
+              coordinate initiatives, and collaborate across diverse teams to deliver meaningful
+              community impact.
+            </p>
+
+            <div class="strengths-grid">
+              <span class="strength-chip">Leadership</span>
+              <span class="strength-chip">Problem-solving</span>
+              <span class="strength-chip">Innovative thinking</span>
+              <span class="strength-chip">Team collaboration</span>
+              <span class="strength-chip">Event coordination</span>
+              <span class="strength-chip">Communication</span>
+              <span class="strength-chip">Organizational skills</span>
+            </div>
+
+            <div class="journey-pillars">
+              <div class="pillar-item glass-subpanel">
+                <h4>Event Experiences</h4>
+                <p>Placeholder for upcoming Rotaract events, initiatives, and community drives.</p>
+              </div>
+              <div class="pillar-item glass-subpanel">
+                <h4>Leadership Responsibilities</h4>
+                <p>Placeholder for roles, team coordination milestones, and responsibilities.</p>
+              </div>
+              <div class="pillar-item glass-subpanel">
+                <h4>Achievements &amp; Moments</h4>
+                <p>Placeholder for recognitions, memorable collaborations, and key takeaways.</p>
+              </div>
+            </div>
+          </article>
+
+          <aside class="journey-gallery reveal" aria-label="Rotaract gallery">
+            <div class="glass-panel photo-slot photo-slot--tall photo-slot--filled">
+              <img
+                src="assets/images/rotaract-01.jpg"
+                alt="Rtr. Yashaswini — Club Service Director, Rotaract Club of Hindusthan College of Engineering and Technology (Year 2026-27)"
+                class="photo-slot__img"
+                loading="lazy"
+              />
+            </div>
+            <div class="photo-slot-row">
+              <div class="glass-panel photo-slot">
+                <div class="photo-slot__inner">
+                  <span>Rotaract Photo Slot 02</span>
+                  <small>Team Collaboration</small>
+                </div>
+              </div>
+              <div class="glass-panel photo-slot">
+                <div class="photo-slot__inner">
+                  <span>Rotaract Photo Slot 03</span>
+                  <small>Leadership Highlight</small>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 07 — EDUCATION & LEARNING JOURNEY
+         ========================================================= -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">07 / Education &amp; Learning</span>
+          <h2 class="section-title">My Academic Journey</h2>
+        </div>
+
+        <div class="education-grid">
+          <article class="glass-panel interactive-glass timeline-card reveal">
+            <div class="timeline-badge">2025 – 2029</div>
+            <h3>B.Tech — Artificial Intelligence &amp; Machine Learning</h3>
+            <p class="timeline-institution">Hindusthan College of Engineering and Technology</p>
+            <p class="body-text">
+              Building a strong foundation in algorithms, programming, data systems, and intelligent
+              computing while actively exploring real-world AI applications.
+            </p>
+          </article>
+
+          <article class="glass-panel interactive-glass learning-card reveal">
+            <h3>Continuous Learning Focus</h3>
+            <p class="body-text">
+              Expanding academic foundations through self-paced online courses, certifications, and
+              hands-on experimentation in:
+            </p>
+            <div class="chip-grid">
+              <span class="glass-chip">Artificial Intelligence</span>
+              <span class="glass-chip">Machine Learning</span>
+              <span class="glass-chip">Computer Science</span>
+              <span class="glass-chip">Programming</span>
+              <span class="glass-chip">Emerging Technologies</span>
+            </div>
+
+            <div class="future-slot glass-subpanel">
+              <span class="future-slot__label">Expandable Archive</span>
+              <p>Reserved space for upcoming academic achievements, technical workshops, and hackathons.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 08 — CONTACT
+         ========================================================= -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">08 / Contact</span>
+          <h2 class="section-title">Let's Connect</h2>
+          <p class="section-subtitle">
+            Open to learning opportunities, collaborations, and conversations around AI &amp; Machine Learning.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="glass-panel interactive-glass contact-info reveal">
+            <h3>Connect Directly</h3>
+            <p class="body-text">
+              Reach out via email or connect on LinkedIn and GitHub.
+            </p>
+
+            <ul class="contact-links">
+              <li class="contact-link-item glass-subpanel">
+                <span class="contact-link-item__label">Email</span>
+                <a href="mailto:yashaswini2803@gmail.com" class="contact-link-item__anchor">yashaswini2803@gmail.com</a>
+              </li>
+              <li class="contact-link-item glass-subpanel">
+                <span class="contact-link-item__label">LinkedIn</span>
+                <a
+                  href="https://www.linkedin.com/in/yashaswini-s-49532a417?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="contact-link-item__anchor"
+                >
+                  linkedin.com/in/yashaswini-s-49532a417
+                </a>
+              </li>
+              <li class="contact-link-item glass-subpanel">
+                <span class="contact-link-item__label">GitHub</span>
+                <a
+                  href="https://github.com/yashaswini2803-design"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="contact-link-item__anchor"
+                >
+                  github.com/yashaswini2803-design
+                </a>
+              </li>
+              <li class="contact-link-item glass-subpanel">
+                <span class="contact-link-item__label">Other Profiles</span>
+                <span class="contact-link-item__value">Placeholder — Kaggle / Portfolio / X</span>
+              </li>
+            </ul>
+          </div>
+
+          <form class="glass-panel interactive-glass contact-form reveal" id="contactForm" novalidate>
+            <h3>Send a Message</h3>
+            <div class="form-group">
+              <label for="contactName">Name</label>
+              <input type="text" id="contactName" name="name" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="contactEmail">Email</label>
+              <input type="email" id="contactEmail" name="email" placeholder="your.email@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="contactMessage">Message</label>
+              <textarea id="contactMessage" name="message" rows="4" placeholder="Write your message..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">
+              <span>Send Message</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="currentYear"></span> Yashaswini S. Designed with Liquid Glassmorphism.</p>
+      <a href="#home" class="back-to-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Certificate Lightbox Modal -->
+  <div class="modal-backdrop" id="certModal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="certModalTitle">
+    <div class="modal-card glass-panel">
+      <button class="modal-close" id="certModalClose" type="button" aria-label="Close certificate preview">&times;</button>
+      <div class="modal-media" id="certModalMedia"></div>
+      <div class="modal-meta">
+        <h3 id="certModalTitle"></h3>
+        <p id="certModalSubtitle"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification for Placeholder Links -->
+  <div class="toast glass-panel" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

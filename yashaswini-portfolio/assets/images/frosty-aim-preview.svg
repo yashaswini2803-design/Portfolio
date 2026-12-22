@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Frosty Aim: Snowball Shooter preview">
+  <defs>
+    <radialGradient id="skyGrad" cx="50%" cy="20%" r="80%">
+      <stop offset="0%" stop-color="#102a54" />
+      <stop offset="70%" stop-color="#071329" />
+      <stop offset="100%" stop-color="#030914" />
+    </radialGradient>
+    <linearGradient id="snowGround" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e0f2fe" />
+      <stop offset="100%" stop-color="#bae6fd" />
+    </linearGradient>
+    <linearGradient id="cannonGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+    <radialGradient id="spiritGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fde047" stop-opacity="0.95" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Night Sky -->
+  <rect width="800" height="450" rx="20" fill="url(#skyGrad)" />
+
+  <!-- Falling Snowflakes -->
+  <g fill="#ffffff" opacity="0.65">
+    <circle cx="95" cy="95" r="2.5" />
+    <circle cx="180" cy="145" r="2" />
+    <circle cx="290" cy="70" r="3" />
+    <circle cx="440" cy="110" r="2" />
+    <circle cx="560" cy="80" r="2.5" />
+    <circle cx="690" cy="130" r="2" />
+    <circle cx="740" cy="210" r="3" />
+    <circle cx="130" cy="240" r="2" />
+    <circle cx="620" cy="260" r="2.5" />
+  </g>
+
+  <!-- Frosty HUD Bar -->
+  <rect x="28" y="24" width="152" height="44" rx="14" fill="rgba(16, 42, 84, 0.7)" stroke="rgba(186, 230, 253, 0.35)" stroke-width="1.5" />
+  <text x="46" y="51" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#bae6fd">SCORE</text>
+  <text x="104" y="53" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="800" fill="#ffffff">420</text>
+  <rect x="146" y="37" width="26" height="18" rx="9" fill="#fbbf24" />
+  <text x="159" y="50" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="800" fill="#0f172a">x3</text>
+
+  <rect x="646" y="24" width="126" height="44" rx="14" fill="rgba(16, 42, 84, 0.7)" stroke="rgba(186, 230, 253, 0.35)" stroke-width="1.5" />
+  <text x="709" y="52" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#e0f2fe">00:45</text>
+
+  <!-- Center Arcade Title Badge -->
+  <text x="400" y="95" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="34" font-weight="800" fill="#ffffff">FROSTY AIM</text>
+  <text x="400" y="122" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600" fill="#38bdf8" letter-spacing="2">SNOWBALL SHOOTER</text>
+
+  <!-- Glowing Frost Spirit Target -->
+  <circle cx="620" cy="185" r="36" fill="url(#spiritGlow)" />
+  <circle cx="620" cy="185" r="11" fill="#fef08a" />
+
+  <!-- Flying Pigeon Target -->
+  <g transform="translate(215, 195)">
+    <ellipse cx="0" cy="2" rx="18" ry="11" fill="#cbd5e1" />
+    <circle cx="14" cy="-7" r="8" fill="#f8fafc" />
+    <polygon points="21,-8 29,-6 21,-4" fill="#fbbf24" />
+    <circle cx="16" cy="-8" r="1.8" fill="#0f172a" />
+    <path d="M-4,0 Q-2,-20 -16,-7 Z" fill="#94a3b8" />
+  </g>
+
+  <!-- Snowy Ground Hills -->
+  <path d="M0 375 Q220 340 420 372 T800 362 L800 450 L0 450 Z" fill="url(#snowGround)" />
+
+  <!-- Snowman Target -->
+  <g transform="translate(645, 342)">
+    <circle cx="0" cy="12" r="21" fill="#ffffff" />
+    <circle cx="0" cy="-14" r="14" fill="#ffffff" />
+    <rect x="-13" y="-3" width="26" height="6" rx="3" fill="#ef4444" />
+    <polygon points="0,-14 -14,-11 0,-9" fill="#f97316" />
+    <circle cx="-5" cy="-17" r="2" fill="#0f172a" />
+    <rect x="-13" y="-28" width="26" height="4" fill="#1e293b" />
+    <rect x="-8" y="-40" width="16" height="12" fill="#1e293b" />
+  </g>
+
+  <!-- Snowball Trajectory & Projectiles -->
+  <circle cx="465" cy="290" r="8" fill="#ffffff" opacity="0.95" />
+  <circle cx="525" cy="245" r="9" fill="#ffffff" />
+  <circle cx="575" cy="212" r="6" fill="#bae6fd" opacity="0.7" />
+
+  <!-- Snowball Cannon on Sled -->
+  <g transform="translate(400, 356)">
+    <g transform="rotate(-38)">
+      <rect x="0" y="-13" width="64" height="26" rx="8" fill="url(#cannonGrad)" />
+      <rect x="57" y="-15" width="9" height="30" rx="4" fill="#e0f2fe" />
+    </g>
+    <path d="M-24 6 A24 24 0 0 1 24 6 Z" fill="#38bdf8" />
+    <rect x="-32" y="4" width="64" height="11" rx="5" fill="#1e293b" />
+  </g>
+</svg>
